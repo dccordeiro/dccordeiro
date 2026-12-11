@@ -22,6 +22,7 @@ Information Systems student at **Universidade Federal Fluminense (UFF)**. Curren
 
 ### Where to find me
 
-- **LinkedIn:** [linkedin.com/in/dccordeiro](https://https://www.linkedin.com/in/dccordeiro/)
+- **LinkedIn:** [linkedin.com/in/dccordeiro](https://www.linkedin.com/in/dccordeiro/)
+
 
 
