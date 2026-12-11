@@ -1,10 +1,10 @@
 ## Hi, my name is Diego Cordeiro! 👋
 
-#### Information Systems student at **Universidade Federal Fluminense (UFF)**. Currently, I focus my practice on **backend development** aiming for my first internship experiences, while deepening my studies in **cybersecurity**.
+I'm an Information Systems student at **Universidade Federal Fluminense (UFF)**. I dedicate my practice to **backend development** while deepening my studies in **cybersecurity** and aiming for my first internship experience.
 
-- 📚 **I'm currently learning** Computer Networks and Java
-- 🛠️ **I'm practicing** version control with Git and GitHub
-- 💻 **I'm working on** automation scripts and small practical projects with Python and Godot
+- **I'm currently learning** Computer Networks and Java
+- **I'm practicing** version control with Git and GitHub
+- **I'm working on** automation scripts and small practical projects with Python and Godot
 
 ---
 
