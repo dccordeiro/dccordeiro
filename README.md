@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hi, my name is Diego Cordeiro! 👋
 
-<!--
-**dccordeiro/dccordeiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Systems student at **Universidade Federal Fluminense (UFF)**. Currently, I focus my practice on **backend development** aiming for my first internship experiences, while deepening my studies in **networking and cybersecurity**.
 
-Here are some ideas to get you started:
+- 📚 **I'm currently learning** Computer Networks and Java
+- 🛠️ **I'm practicing** version control with Git and GitHub
+- 💻 **I'm working on** automation scripts and small practical projects with Python and Godot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Technologies and Tools
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="35" width="35" alt="C" /> 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="35" width="35" alt="Python" /> 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="35" width="35" alt="Java" /> 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg" height="35" width="35" alt="Godot" /> 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="35" width="35" alt="Git" />
+</div>
+
+---
+
+### Where to find me
+
+- **LinkedIn:** [linkedin.com/in/dccordeiro](https://https://www.linkedin.com/in/dccordeiro/)
+
+
